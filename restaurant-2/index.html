@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<script>document.documentElement.className+=" js";</script>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أسماك بحري — سمك طازة في المعادي</title>
+<meta name="description" content="أسماك بحري، مطعم سمك في المعادي. اختار من التلاجة، وزن، وشوي أو قلي. اطلب على واتساب.">
+<meta name="theme-color" content="#f5f9fa">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e3b4a'/%3E%3Cpath d='M8 16c4-5 9-5 13 0-4 5-9 5-13 0z' fill='%2378cfe0'/%3E%3Ccircle cx='17' cy='15' r='1.4' fill='%230e3b4a'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --paper:#f5f9fa; --white:#fff; --sea:#0e3b4a; --sea-2:#14586d;
+    --aqua:#1e8ba8; --aqua-soft:#e2f2f6; --muted:#6c8791; --line:#dbe8ec;
+    --pad:20px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--paper);color:var(--sea);
+    font-family:system-ui,"Segoe UI",Tahoma,sans-serif;font-size:16px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;padding-bottom:28px;
+  }
+  h1,h2,h3,p,figure,ul{margin:0}
+  ul{padding:0;list-style:none}
+  a{color:inherit;text-decoration:none}
+  svg{display:block;max-width:100%}
+  .wrap{max-width:580px;margin:0 auto;padding:0 var(--pad)}
+
+  .hero{position:relative;background:var(--white);border-bottom:1px solid var(--line);overflow:hidden}
+  .hero .wave{position:absolute;inset:auto 0 -1px 0;height:64px;opacity:.5}
+  .hero .inner{position:relative;padding:22px 0 30px}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:17px}
+  .logo .b{width:28px;height:28px;border-radius:9px;background:var(--sea);display:grid;place-items:center;color:#9fe3f2;font-size:14px;font-weight:900}
+  .pill{display:inline-flex;align-items:center;gap:6px;font-size:12px;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:6px 10px;color:var(--sea-2);white-space:nowrap}
+  .pill .dot{width:7px;height:7px;border-radius:50%;background:#159a6b}
+  .pill.off .dot{background:#c2452a}
+  h1{font-size:42px;line-height:1.02;letter-spacing:-.025em;font-weight:800;margin-top:22px}
+  .lede{margin-top:12px;color:var(--sea-2);font-size:16px;max-width:33ch}
+  .fishline{margin-top:16px;font-size:13px;color:var(--muted)}
+  .fishline b{color:var(--sea)}
+  .cta{display:flex;gap:9px;margin-top:18px}
+  .btn{flex:1;min-height:50px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:700;font-size:15px;white-space:nowrap;padding:0 10px}
+  .btn svg{width:17px;height:17px;flex:none}
+  .btn.a{background:var(--aqua);color:#fff}
+  .btn.b{background:var(--white);border:1px solid var(--line);color:var(--sea)}
+
+  section{padding:32px 0}
+  .sh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:16px}
+  h2{font-size:24px;font-weight:800;letter-spacing:-.01em}
+  .sh span{font-size:12.5px;color:var(--muted);white-space:nowrap}
+
+  /* steps */
+  .steps{display:grid;gap:10px}
+  .step{display:flex;gap:12px;align-items:flex-start;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:14px}
+  .step .n{flex:none;width:28px;height:28px;border-radius:50%;background:var(--aqua-soft);color:var(--sea-2);display:grid;place-items:center;font-weight:800;font-size:13.5px}
+  .step b{display:block;font-size:15px}
+  .step p{font-size:13px;color:var(--muted);margin-top:2px}
+
+  /* price table */
+  .tbl{background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .trow{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:13px 15px;border-bottom:1px solid var(--line);font-size:15px}
+  .trow:last-child{border-bottom:0}
+  .trow .l{display:flex;flex-direction:column;min-width:0}
+  .trow .l b{font-weight:700}
+  .trow .l span{font-size:12px;color:var(--muted)}
+  .trow .r{font-weight:800;white-space:nowrap;color:var(--sea)}
+  .trow .r i{font-style:normal;font-size:10.5px;color:var(--muted);font-weight:600;margin-inline-start:3px}
+  .note{margin-top:12px;font-size:12.5px;color:var(--muted)}
+
+  /* hours */
+  .hoursbox{display:grid;gap:8px}
+  .hrow{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-size:14px}
+  .hrow b{font-weight:700;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .hrow span{color:var(--muted);white-space:nowrap}
+  .hrow.now{border-color:var(--aqua);background:var(--aqua-soft)}
+  .hrow.now b::after{content:"النهاردة";font-size:10.5px;font-weight:800;color:#fff;background:var(--aqua);padding:1px 7px;border-radius:999px}
+
+  /* place */
+  .place{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:18px}
+  .place .k{font-size:12px;letter-spacing:.08em;color:var(--muted)}
+  .place .v{font-size:16px;font-weight:700;margin-top:5px}
+  .place p{font-size:13.5px;color:var(--muted);margin-top:8px}
+  .place .row{display:flex;gap:9px;margin-top:14px}
+  .place .row a{flex:1;min-height:48px;border-radius:12px;border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center;gap:7px;font-size:14px;font-weight:700;white-space:nowrap}
+  .place .row a.map{background:var(--sea);color:#eaf7fa;border-color:var(--sea)}
+  .place .row svg{width:16px;height:16px}
+
+  footer{border-top:1px solid var(--line);padding:24px 0 10px;font-size:12.5px;color:var(--muted)}
+  footer b{display:block;color:var(--sea);font-size:15px;margin-bottom:4px}
+
+  .reveal{transition:opacity .45s ease,transform .45s ease}
+  html.js .reveal{opacity:0;transform:translateY(8px)}
+  html.js .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){html.js .reveal{opacity:1;transform:none;transition:none}}
+  @media (min-width:560px){
+    h1{font-size:52px}
+    .steps{grid-template-columns:repeat(3,1fr)}
+    .hrow{font-size:14.5px}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <svg class="wave" viewBox="0 0 600 64" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 40c60-18 120 18 180 6s120-30 180-12 120 24 240 8v22H0z" fill="#cfeaf1"/>
+    <path d="M0 52c70-14 130 12 200 4s120-22 180-8 120 18 220 6v10H0z" fill="#a9dbe8" opacity=".7"/>
+  </svg>
+  <div class="inner wrap">
+    <div class="top">
+      <span class="logo"><span class="b">ب</span>أسماك بحري</span>
+      <span class="pill" id="status"><span class="dot"></span><span id="statusText">مفتوح</span></span>
+    </div>
+    <h1>سمك طازة،<br>بيتوزن قدامك.</h1>
+    <p class="lede">بنشتري من سوق العبور كل يوم الصبح، والتلاجة قدامك تختار منها وتشوف الوزن بعينك.</p>
+    <p class="fishline">النهاردة في التلاجة: <b>دنيس · قاروص · بوري · جمبري</b></p>
+    <div class="cta">
+      <a class="btn a" href="https://wa.me/201004445555?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B7%D9%84%D8%A8+%D9%85%D9%86+%D8%A3%D8%B3%D9%85%D8%A7%D9%83+%D8%A8%D8%AD%D8%B1%D9%8A%3A">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.2 14.8l-.4-.2-2.8.7.7-2.7-.2-.4A8 8 0 0 1 12 4Z"/></svg>
+        اطلب على واتساب
+      </a>
+      <a class="btn b" href="tel:+201004445555">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></svg>
+        كلمنا
+      </a>
+    </div>
+  </div>
+</header>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="sh"><h2>بتطلب إزاي</h2><span>3 خطوات</span></div>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><div><b>اختار من التلاجة</b><p>السمك بيتعرض على تلج، والويتر بيمسكلك اللي عينك عليه.</p></div></div>
+      <div class="step"><span class="n">2</span><div><b>يتوزن قدامك</b><p>الميزان على الكاشير، والسعر بالكيلو مكتوب على التلاجة.</p></div></div>
+      <div class="step"><span class="n">3</span><div><b>شوي أو قلي</b><p>الشوي على الفحم بياخد 20 دقيقة، والقلي أسرع شوية.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="sh"><h2>أسعار الكيلو</h2><span>بتتغير مع السوق</span></div>
+    <div class="tbl">
+      <div class="trow"><div class="l"><b>دنيس</b><span>بيتشوى صحن</span></div><div class="r">320<i>ج.م/كيلو</i></div></div>
+      <div class="trow"><div class="l"><b>قاروص</b><span>لحمه سميكة</span></div><div class="r">340<i>ج.م/كيلو</i></div></div>
+      <div class="trow"><div class="l"><b>بوري</b><span>مقلي أو مشوي</span></div><div class="r">180<i>ج.م/كيلو</i></div></div>
+      <div class="trow"><div class="l"><b>بلطي</b><span>مقلي، الأرخص</span></div><div class="r">140<i>ج.م/كيلو</i></div></div>
+      <div class="trow"><div class="l"><b>جمبري</b><span>جامبو، بالكيلو</span></div><div class="r">480<i>ج.م/كيلو</i></div></div>
+      <div class="trow"><div class="l"><b>كاليماري</b><span>مقلي حلقات</span></div><div class="r">260<i>ج.م/كيلو</i></div></div>
+      <div class="trow"><div class="l"><b>سبيط</b><span>يتشوى أو يتقلي</span></div><div class="r">300<i>ج.م/كيلو</i></div></div>
+    </div>
+    <p class="note">الأسعار بتتحدث كل يوم الصبح حسب سوق العبور. لو عايز تعرف سعر النهاردة قبل ما تيجي، ابعتلنا على واتساب.</p>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="sh"><h2>أطباق جاهزة</h2><span>من المطبخ</span></div>
+    <div class="tbl">
+      <div class="trow"><div class="l"><b>طاجن جمبري</b><span>صوص طماطم وشطة</span></div><div class="r">220<i>ج.م</i></div></div>
+      <div class="trow"><div class="l"><b>شوربة سيفود</b><span>طبق كبير</span></div><div class="r">90<i>ج.م</i></div></div>
+      <div class="trow"><div class="l"><b>رز صيادية</b><span>بالسمك المملح</span></div><div class="r">45<i>ج.م</i></div></div>
+      <div class="trow"><div class="l"><b>سلطة خضراء</b><span>بلدي</span></div><div class="r">30<i>ج.م</i></div></div>
+      <div class="trow"><div class="l"><b>طحينة</b><span>بالليمون</span></div><div class="r">25<i>ج.م</i></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="sh"><h2>المواعيد</h2><span>كل يوم</span></div>
+    <div class="hoursbox" id="hours">
+      <div class="hrow" data-day="6"><b>السبت</b><span>12 الظهر لـ 12 بالليل</span></div>
+      <div class="hrow" data-day="0"><b>الحد</b><span>12 الظهر لـ 12 بالليل</span></div>
+      <div class="hrow" data-day="1"><b>الاتنين</b><span>12 الظهر لـ 12 بالليل</span></div>
+      <div class="hrow" data-day="2"><b>التلات</b><span>12 الظهر لـ 12 بالليل</span></div>
+      <div class="hrow" data-day="3"><b>الأربع</b><span>12 الظهر لـ 12 بالليل</span></div>
+      <div class="hrow" data-day="4"><b>الخميس</b><span>12 الظهر لـ 1 بعد نص الليل</span></div>
+      <div class="hrow" data-day="5"><b>الجمعة</b><span>1 الظهر لـ 1 بعد نص الليل</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="sh"><h2>المكان</h2><span>المعادي</span></div>
+    <div class="place">
+      <p class="k">العنوان</p>
+      <p class="v">12 كورنيش المعادي، المعادي، القاهرة</p>
+      <p>على النيل مباشرة، قبل نادي المعادي بـ 200 متر. الدور الأرضي، فيه ترابيزات بره على الكورنيش. أقرب مترو: المعادي، وبعده 6 دقايق مشي.</p>
+      <div class="row">
+        <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=12%20Corniche%20El%20Maadi%2C%20Cairo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          الخريطة
+        </a>
+        <a href="tel:+201004445555">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></svg>
+          <span dir="ltr">0100 444 5555</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <b>أسماك بحري</b>
+    <p>12 كورنيش المعادي · <span dir="ltr">0100 444 5555</span></p>
+    <p>مفتوح كل يوم من 12 الظهر لـ 12 بالليل، والخميس والجمعة لـ 1.</p>
+    <p>الحجز للعزايم والمناسبات قبلها بيوم على واتساب.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var H={0:[12*60,24*60],1:[12*60,24*60],2:[12*60,24*60],3:[12*60,24*60],4:[12*60,25*60],5:[13*60,25*60],6:[12*60,24*60]};
+  function lab(m){
+    if(m===12*60) return '12 الظهر'; if(m===13*60) return '1 الظهر';
+    if(m===24*60) return '12 بالليل'; if(m===25*60) return '1 بعد نص الليل';
+    return Math.floor(m/60)+':00';
+  }
+  var now=new Date(),d=now.getDay(),mins=now.getHours()*60+now.getMinutes();
+  var t=H[d],y=H[(d+6)%7],open=false,close=0,openAt=0;
+  if(t&&mins>=t[0]&&mins<t[1]){open=true;close=t[1];}
+  if(!open&&y&&mins<(y[1]-1440)){open=true;close=y[1]-1440;}
+  if(!open){ if(t&&mins<t[0]) openAt=t[0]; else { var n=H[(d+1)%7]; openAt=n?n[0]:12*60; } }
+  var s=document.getElementById('status'),st=document.getElementById('statusText');
+  if(open){ st.textContent='مفتوح لحد '+lab(close); }
+  else { s.classList.add('off'); st.textContent='مقفول · بيفتح '+lab(openAt); }
+  var rows=document.querySelectorAll('.hrow');
+  for(var i=0;i<rows.length;i++){ if(parseInt(rows[i].getAttribute('data-day'),10)===d) rows[i].classList.add('now'); }
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){ for(var j=0;j<els.length;j++) els[j].classList.add('in'); return; }
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); },{rootMargin:'0px 0px -6% 0px'});
+  for(var k=0;k<els.length;k++) io.observe(els[k]);
+})();
+</script>
+</body>
+</html>

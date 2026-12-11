@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<script>document.documentElement.className+=" js";</script>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مركز النيل الطبي — باطنة وأطفال في المهندسين</title>
+<meta name="description" content="مركز النيل الطبي، المهندسين. عيادة باطنة وأطفال وتحاليل، بمواعيد محترمة. احجز على واتساب.">
+<meta name="theme-color" content="#f6f8f6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%234a6b5a'/%3E%3Cpath d='M16 9v14M9 16h14' stroke='%23f6f8f6' stroke-width='3.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --paper:#f6f8f6; --white:#fff; --ink:#1e2a24; --ink-2:#41544a;
+    --sage:#4a6b5a; --sage-soft:#e7efe9; --muted:#6f8079; --line:#e2e9e4;
+    --pad:20px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--paper);color:var(--ink);
+    font-family:system-ui,"Segoe UI",Tahoma,sans-serif;font-size:16px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;padding-bottom:96px;
+  }
+  h1,h2,h3,p,ul{margin:0}
+  ul{padding:0;list-style:none}
+  a{color:inherit;text-decoration:none}
+  svg{display:block;max-width:100%}
+  .wrap{max-width:580px;margin:0 auto;padding:0 var(--pad)}
+
+  header.hero{background:var(--white);border-bottom:1px solid var(--line);padding:18px 0 26px}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:16.5px;color:var(--sage)}
+  .logo .m{width:30px;height:30px;border-radius:9px;background:var(--sage-soft);display:grid;place-items:center;color:var(--sage)}
+  .logo small{display:block;color:var(--muted);font-size:11px;font-weight:600;line-height:1.2}
+  .state{font-size:12px;color:var(--sage);background:var(--sage-soft);border-radius:999px;padding:6px 11px;white-space:nowrap;font-weight:700}
+  .state.off{color:#a2583f;background:#fbeee8}
+  h1{font-size:34px;line-height:1.16;letter-spacing:-.02em;font-weight:800;margin-top:22px;max-width:19ch}
+  .lede{margin-top:12px;color:var(--ink-2);font-size:16px;max-width:34ch}
+  .cta{display:flex;gap:9px;margin-top:18px}
+  .btn{flex:1;min-height:50px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:700;font-size:15px;white-space:nowrap;padding:0 10px;border:1px solid transparent}
+  .btn svg{width:17px;height:17px;flex:none}
+  .btn.p{background:var(--sage);color:#fff}
+  .btn.s{background:#fff;border-color:var(--line);color:var(--sage)}
+  .trust{display:flex;gap:14px;margin-top:16px;flex-wrap:wrap;color:var(--muted);font-size:12.5px}
+  .trust span{display:flex;align-items:center;gap:6px}
+  .trust svg{width:14px;height:14px;color:var(--sage)}
+
+  section{padding:30px 0}
+  .sh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px}
+  h2{font-size:23px;font-weight:800;letter-spacing:-.01em}
+  .sh span{font-size:12.5px;color:var(--muted);white-space:nowrap}
+
+  .services{display:grid;gap:10px}
+  .svc{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}
+  .svc .ic{flex:none;width:38px;height:38px;border-radius:11px;background:var(--sage-soft);display:grid;place-items:center;color:var(--sage)}
+  .svc .ic svg{width:19px;height:19px}
+  .svc b{display:block;font-size:15.5px}
+  .svc p{font-size:13px;color:var(--muted);margin-top:2px}
+  .svc .pr{margin-inline-start:auto;font-weight:800;font-size:14.5px;white-space:nowrap;color:var(--sage)}
+
+  .doc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;gap:14px}
+  .doc + .doc{margin-top:10px}
+  .doc .av{flex:none;width:52px;height:52px;border-radius:50%;background:var(--sage);color:#fff;display:grid;place-items:center;font-weight:800;font-size:18px}
+  .doc .info b{font-size:16px;display:block}
+  .doc .info .sp{font-size:13px;color:var(--muted);margin-top:1px}
+  .doc .days{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}
+  .doc .days span{font-size:11.5px;border:1px solid var(--line);border-radius:999px;padding:3px 9px;color:var(--ink-2);background:var(--paper);white-space:nowrap}
+  .doc .days span.now{border-color:var(--sage);background:var(--sage-soft);color:var(--sage);font-weight:700}
+
+  .hours{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .hr{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line);font-size:14.5px}
+  .hr:last-child{border-bottom:0}
+  .hr b{font-weight:700;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .hr span{color:var(--muted);white-space:nowrap}
+  .hr.now{background:var(--sage-soft)}
+  .hr.now b::after{content:"النهاردة";font-size:10.5px;font-weight:800;color:#fff;background:var(--sage);padding:1px 7px;border-radius:999px}
+
+  .place{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
+  .place .v{font-size:16px;font-weight:700;margin-top:4px}
+  .place p{font-size:13.5px;color:var(--muted);margin-top:7px}
+  .place .acts{display:flex;gap:9px;margin-top:14px}
+  .place .acts a{flex:1;min-height:48px;border-radius:12px;border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center;gap:7px;font-size:14px;font-weight:700;white-space:nowrap}
+  .place .acts a.map{background:var(--sage);border-color:var(--sage);color:#fff}
+  .place .acts svg{width:16px;height:16px}
+
+  footer{border-top:1px solid var(--line);padding:22px 0 8px;color:var(--muted);font-size:12.5px}
+  footer b{color:var(--ink);font-size:15px;display:block;margin-bottom:4px}
+
+  .dock{position:fixed;inset:auto 0 0 0;z-index:20;background:rgba(246,248,246,.96);border-top:1px solid var(--line);backdrop-filter:blur(8px)}
+  .dock .in{display:flex;gap:8px;padding:10px var(--pad);max-width:580px;margin:0 auto}
+  .dock a{flex:1;min-height:48px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:700;font-size:14.5px}
+  .dock a.wa{background:var(--sage);color:#fff}
+  .dock a.cl{background:#fff;border:1px solid var(--line);color:var(--sage)}
+  .dock svg{width:17px;height:17px}
+
+  .reveal{transition:opacity .45s ease,transform .45s ease}
+  html.js .reveal{opacity:0;transform:translateY(8px)}
+  html.js .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){html.js .reveal{opacity:1;transform:none;transition:none}}
+  @media (min-width:560px){ h1{font-size:38px} .services{grid-template-columns:1fr 1fr} }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <span class="logo"><span class="m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" style="width:16px;height:16px"><path d="M12 6v12M6 12h12"/></svg></span><span>مركز النيل الطبي<small>المهندسين · باطنة وأطفال</small></span></span>
+      <span class="state" id="state">مفتوح</span>
+    </div>
+    <h1>موعد في نفس اليوم، ودكتور بيقرا ملفك قبل ما تدخل.</h1>
+    <p class="lede">عيادة صغيرة في المهندسين، الكشف فيها 20 دقيقة مش 5، والملف بيتبني عندنا من أول زيارة.</p>
+    <div class="cta">
+      <a class="btn p" href="https://wa.me/201006667777?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%AD%D8%AC%D8%B2+%D9%85%D9%88%D8%B9%D8%AF+%D9%81%D9%8A+%D9%85%D8%B1%D9%83%D8%B2+%D8%A7%D9%84%D9%86%D9%8A%D9%84+%D8%A7%D9%84%D8%B7%D8%A8%D9%8A.">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.2 14.8l-.4-.2-2.8.7.7-2.7-.2-.4A8 8 0 0 1 12 4Z"/></svg>
+        احجز على واتساب
+      </a>
+      <a class="btn s" href="tel:+201006667777">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></svg>
+        اتصل بالعيادة
+      </a>
+    </div>
+    <div class="trust">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg>معمل تحاليل في نفس المكان</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg>تأمين أكسا وبوبا</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12l4 4 10-10"/></svg>مواعيد بالحجز</span>
+    </div>
+  </div>
+</header>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="sh"><h2>الخدمات</h2><span>الكشف شامل المتابعة</span></div>
+    <div class="services">
+      <div class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21s-7-4.3-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.7-7 10-7 10Z"/></svg></span><div><b>كشف باطنة</b><p>ضغط وسكر ودهون، وملف متابعة كل 3 شهور.</p></div><span class="pr">250 ج.م</span></div>
+      <div class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c1.5-4 4-6 7-6s5.5 2 7 6"/></svg></span><div><b>كشف أطفال</b><p>متابعة نمو وتطعيمات من الولادة لـ 12 سنة.</p></div><span class="pr">200 ج.م</span></div>
+      <div class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M7 3h10v6a5 5 0 0 1-10 0z"/><path d="M12 14v7"/></svg></span><div><b>سحب تحاليل</b><p>المعمل بياخد العينة في نفس الزيارة، والنتيجة بواتساب.</p></div><span class="pr">من 120 ج.م</span></div>
+      <div class="svc"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M6 4h12v16H6z"/><path d="M9 9h6M9 13h6M9 17h3"/></svg></span><div><b>متابعة</b><p>زيارة قصيرة لمراجعة نتيجة أو تعديل جرعة.</p></div><span class="pr">150 ج.م</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="sh"><h2>الدكاترة</h2><span>بالمواعيد</span></div>
+    <div class="doc">
+      <span class="av">ه</span>
+      <div class="info">
+        <b>د. هالة منصور</b>
+        <div class="sp">أخصائية أمراض باطنة وسكر</div>
+        <div class="days">
+          <span data-day="6">السبت 5 لـ 9</span>
+          <span data-day="2">التلات 5 لـ 9</span>
+          <span data-day="4">الخميس 5 لـ 9</span>
+        </div>
+      </div>
+    </div>
+    <div class="doc">
+      <span class="av">ك</span>
+      <div class="info">
+        <b>د. كريم صبحي</b>
+        <div class="sp">أخصائي أطفال وحديثي ولادة</div>
+        <div class="days">
+          <span data-day="0">الحد 6 لـ 10</span>
+          <span data-day="2">التلات 6 لـ 10</span>
+          <span data-day="3">الأربع 6 لـ 10</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="sh"><h2>مواعيد العيادة</h2><span>الجمعة مقفول</span></div>
+    <div class="hours" id="hours">
+      <div class="hr" data-day="6"><b>السبت</b><span>10 الصبح لـ 10 بالليل</span></div>
+      <div class="hr" data-day="0"><b>الحد</b><span>10 الصبح لـ 10 بالليل</span></div>
+      <div class="hr" data-day="1"><b>الاتنين</b><span>10 الصبح لـ 10 بالليل</span></div>
+      <div class="hr" data-day="2"><b>التلات</b><span>10 الصبح لـ 10 بالليل</span></div>
+      <div class="hr" data-day="3"><b>الأربع</b><span>10 الصبح لـ 10 بالليل</span></div>
+      <div class="hr" data-day="4"><b>الخميس</b><span>10 الصبح لـ 8 بالليل</span></div>
+      <div class="hr" data-day="5"><b>الجمعة</b><span>مقفول</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="sh"><h2>العنوان</h2><span>المهندسين</span></div>
+    <div class="place">
+      <p style="font-size:12px;letter-spacing:.08em;color:var(--muted)">العنوان</p>
+      <p class="v">6 شارع البطل أحمد عبد العزيز، المهندسين</p>
+      <p>الدور التالت، فوق صيدلية العزيزي، والعمارة فيها أسانسير. أقرب مترو: البحوث، 8 دقايق مشي. فيه انتظار في الشارع بعد 6 المغرب.</p>
+      <div class="acts">
+        <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=6%20El%20Batal%20Ahmed%20Abdel%20Aziz%2C%20Mohandessin%2C%20Giza">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          الخريطة
+        </a>
+        <a href="tel:+201006667777">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></svg>
+          <span dir="ltr">0100 666 7777</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <b>مركز النيل الطبي</b>
+    <p>6 شارع البطل أحمد عبد العزيز، المهندسين · <span dir="ltr">0100 666 7777</span></p>
+    <p>من السبت للخميس، 10 الصبح لـ 10 بالليل. الجمعة مقفول.</p>
+    <p>الحجز بواتساب، وبنأكد الموعد في نفس اليوم.</p>
+  </div>
+</footer>
+
+<div class="dock">
+  <div class="in">
+    <a class="wa" href="https://wa.me/201006667777?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%AD%D8%AC%D8%B2+%D9%85%D9%88%D8%B9%D8%AF+%D9%81%D9%8A+%D9%85%D8%B1%D9%83%D8%B2+%D8%A7%D9%84%D9%86%D9%8A%D9%84+%D8%A7%D9%84%D8%B7%D8%A8%D9%8A.">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.2 14.8l-.4-.2-2.8.7.7-2.7-.2-.4A8 8 0 0 1 12 4Z"/></svg>
+      احجز موعد
+    </a>
+    <a class="cl" href="tel:+201006667777">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></svg>
+      اتصل
+    </a>
+  </div>
+</div>
+
+<script>
+(function(){
+  var H={0:[10*60,22*60],1:[10*60,22*60],2:[10*60,22*60],3:[10*60,22*60],4:[10*60,20*60],6:[10*60,22*60]};
+  var now=new Date(),d=now.getDay(),mins=now.getHours()*60+now.getMinutes();
+  var t=H[d],open=false;
+  if(t && mins>=t[0] && mins<t[1]) open=true;
+  var st=document.getElementById('state');
+  if(!open){ st.textContent='مقفول دلوقتي'; st.classList.add('off'); }
+  else { st.textContent='مفتوح دلوقتي'; }
+  var rows=document.querySelectorAll('.hr');
+  for(var i=0;i<rows.length;i++){ if(parseInt(rows[i].getAttribute('data-day'),10)===d) rows[i].classList.add('now'); }
+  var ds=document.querySelectorAll('.doc .days span');
+  for(var j=0;j<ds.length;j++){ if(parseInt(ds[j].getAttribute('data-day'),10)===d) ds[j].classList.add('now'); }
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){ for(var k=0;k<els.length;k++) els[k].classList.add('in'); return; }
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); },{rootMargin:'0px 0px -6% 0px'});
+  for(var m=0;m<els.length;m++) io.observe(els[m]);
+})();
+</script>
+</body>
+</html>

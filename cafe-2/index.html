@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<script>document.documentElement.className+=" js";</script>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بندق — قهوة مختصة في الزمالك</title>
+<meta name="description" content="بندق، كافيه قهوة مختصة في الزمالك. تحميص أسبوعي، حلويات بتتعمل في المطبخ. اطلب على واتساب.">
+<meta name="theme-color" content="#fbfaf7">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%236b7a4a'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23fbfaf7'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --paper:#fbfaf7; --ink:#14140f; --ink-2:#3d3d34; --muted:#7c7c70;
+    --line:#e6e3da; --olive:#6b7a4a; --olive-soft:#eef0e4;
+    --pad:20px; --max:600px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:system-ui,"Segoe UI",Tahoma,sans-serif;
+    font-size:16px; line-height:1.65; -webkit-font-smoothing:antialiased;
+    padding-bottom:96px;
+  }
+  h1,h2,h3,p,figure,ul{margin:0}
+  ul{padding:0;list-style:none}
+  a{color:inherit;text-decoration:none}
+  svg{display:block;max-width:100%}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+
+  /* nav */
+  nav{
+    position:sticky;top:0;z-index:10;background:rgba(251,250,247,.92);
+    backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+  }
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+  .wordmark{font-weight:800;letter-spacing:.02em;font-size:19px;display:flex;align-items:center;gap:8px}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--olive);display:inline-block}
+  .status{font-size:12.5px;color:var(--muted);display:flex;align-items:center;gap:6px}
+  .status .pip{width:7px;height:7px;border-radius:50%;background:var(--olive)}
+  .status.closed .pip{background:#b9542f}
+
+  /* hero */
+  header.hero{padding:26px 0 8px}
+  .eyebrow{font-size:12px;letter-spacing:.14em;color:var(--olive);font-weight:700}
+  h1{font-size:56px;line-height:.98;letter-spacing:-.03em;font-weight:800;margin-top:10px}
+  .lede{color:var(--ink-2);font-size:16.5px;margin-top:14px;max-width:32ch}
+  .hero-art{margin-top:18px;border:1px solid var(--line);border-radius:18px;background:#fff;overflow:hidden}
+  .meta-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .tag{
+    font-size:12.5px;border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:6px 11px;color:var(--ink-2);white-space:nowrap;
+  }
+
+  /* sections */
+  section{padding:34px 0}
+  .shead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:16px}
+  h2{font-size:24px;font-weight:800;letter-spacing:-.01em}
+  .shead .hint{font-size:12.5px;color:var(--muted);white-space:nowrap}
+
+  /* menu */
+  .group + .group{margin-top:26px}
+  .gtitle{font-size:13px;font-weight:700;color:var(--olive);letter-spacing:.1em;margin-bottom:10px}
+  .items{display:grid;gap:10px}
+  .item{
+    display:flex;align-items:baseline;gap:10px;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:13px 14px;
+  }
+  .item .t{flex:1;min-width:0}
+  .item .nm{font-weight:700;font-size:15.5px}
+  .item .ds{font-size:12.5px;color:var(--muted);margin-top:1px}
+  .item .pr{font-weight:800;font-size:15px;white-space:nowrap}
+  .item .pr i{font-style:normal;font-size:10.5px;color:var(--muted);font-weight:600;margin-inline-start:2px}
+  .note{margin-top:14px;font-size:12.5px;color:var(--muted)}
+
+  /* hours grid */
+  .days{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+  .day{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:#fff;font-size:13.5px}
+  .day b{display:block;font-size:13px;font-weight:700}
+  .day span{color:var(--muted);font-size:12.5px;white-space:nowrap}
+  .day.now{border-color:var(--olive);background:var(--olive-soft)}
+  .day.now b{color:var(--olive)}
+
+  /* address */
+  .place{border:1px solid var(--line);border-radius:16px;background:#fff;padding:18px}
+  .place .lbl{font-size:12px;letter-spacing:.1em;color:var(--muted)}
+  .place .addr{font-size:16px;font-weight:700;margin-top:6px}
+  .place p{color:var(--ink-2);font-size:13.5px;margin-top:8px}
+  .place .btns{display:flex;gap:10px;margin-top:16px}
+  .b{
+    flex:1;display:inline-flex;align-items:center;justify-content:center;gap:7px;
+    min-height:48px;border-radius:12px;font-weight:700;font-size:14.5px;border:1px solid var(--line);
+    white-space:nowrap;padding:0 10px;background:#fff;
+  }
+  .b svg{width:17px;height:17px;flex:none}
+  .b.solid{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+
+  /* story */
+  .story p{color:var(--ink-2);font-size:15px}
+  .story p + p{margin-top:12px}
+
+  footer{border-top:1px solid var(--line);padding:24px 0 8px;color:var(--muted);font-size:12.5px}
+  footer b{color:var(--ink);display:block;font-size:15px;margin-bottom:4px}
+
+  /* floating cta */
+  .dock{
+    position:fixed;bottom:14px;right:50%;transform:translateX(50%);
+    width:min(calc(100% - 28px),var(--max));z-index:20;
+    display:flex;gap:8px;padding:8px;border-radius:18px;
+    background:rgba(251,250,247,.94);border:1px solid var(--line);
+    box-shadow:0 10px 30px rgba(20,20,15,.12);backdrop-filter:blur(8px);
+  }
+  .dock a{flex:1;min-height:46px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:700;font-size:14.5px}
+  .dock a svg{width:17px;height:17px}
+  .dock .wa{background:#1f8a4c;color:#fff}
+  .dock .cl{background:#fff;border:1px solid var(--line)}
+
+  .reveal{transition:opacity .45s ease,transform .45s ease}
+  html.js .reveal{opacity:0;transform:translateY(8px)}
+  html.js .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){html.js .reveal{opacity:1;transform:none;transition:none}}
+  @media (min-width:560px){
+    h1{font-size:66px}
+    .days{grid-template-columns:repeat(4,1fr)}
+    .items{grid-template-columns:1fr 1fr}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <span class="wordmark"><span class="dot"></span>بندق</span>
+    <span class="status" id="status"><span class="pip"></span><span id="statusText">مفتوح</span></span>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">قهوة مختصة · الزمالك</p>
+    <h1>بندق</h1>
+    <p class="lede">بنحمّص كل أسبوع على دفعات صغيرة، والقهوة بتتعمل على البار قدامك في أقل من دقيقتين.</p>
+    <div class="hero-art">
+      <svg viewBox="0 0 560 240" aria-label="رسم بسيط لكوب قهوة على بار">
+        <rect width="560" height="240" fill="#f4f2ea"/>
+        <circle cx="120" cy="74" r="52" fill="#eef0e4"/>
+        <circle cx="452" cy="180" r="72" fill="#eef0e4"/>
+        <rect x="60" y="168" width="440" height="8" rx="4" fill="#ddd9cc"/>
+        <path d="M228 88h84v46a30 30 0 0 1-30 30h-24a30 30 0 0 1-30-30z" fill="#6b7a4a"/>
+        <path d="M312 96h14a16 16 0 0 1 0 32h-14" fill="none" stroke="#6b7a4a" stroke-width="7" stroke-linecap="round"/>
+        <path d="M252 74c-5-8 5-12 0-20M276 74c-5-8 5-12 0-20" stroke="#b9bda6" stroke-width="4" stroke-linecap="round" fill="none"/>
+        <circle cx="430" cy="96" r="4" fill="#c9c4b3"/><circle cx="470" cy="120" r="3" fill="#c9c4b3"/><circle cx="90" cy="128" r="3" fill="#c9c4b3"/>
+      </svg>
+    </div>
+    <div class="meta-row">
+      <span class="tag">تحميص أسبوعي</span>
+      <span class="tag">حلويات من مطبخنا</span>
+      <span class="tag">واي فاي وترابيزة شغل</span>
+      <span class="tag">للتحويل من 50 ج.م</span>
+    </div>
+  </div>
+</header>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="shead"><h2>القهوة</h2><span class="hint">ساخنة</span></div>
+    <div class="group">
+      <p class="gtitle">سودا</p>
+      <div class="items">
+        <div class="item"><div class="t"><div class="nm">إسبريسو</div><div class="ds">دوبل، تحميصة الأسبوع</div></div><div class="pr">45<i>ج.م</i></div></div>
+        <div class="item"><div class="t"><div class="nm">أمريكانو</div><div class="ds">مياه معدنية ساخنة</div></div><div class="pr">50<i>ج.م</i></div></div>
+        <div class="item"><div class="t"><div class="nm">V60</div><div class="ds">فلتر، بيتغير كل أسبوع</div></div><div class="pr">65<i>ج.م</i></div></div>
+        <div class="item"><div class="t"><div class="nm">كولد برو</div><div class="ds">نقع 18 ساعة</div></div><div class="pr">70<i>ج.م</i></div></div>
+      </div>
+    </div>
+    <div class="group">
+      <p class="gtitle">باللبن</p>
+      <div class="items">
+        <div class="item"><div class="t"><div class="nm">فلات وايت</div><div class="ds">لبن كامل أو شوفان</div></div><div class="pr">60<i>ج.م</i></div></div>
+        <div class="item"><div class="t"><div class="nm">لاتيه</div><div class="ds">كوب كبير</div></div><div class="pr">60<i>ج.م</i></div></div>
+        <div class="item"><div class="t"><div class="nm">كابتشينو</div><div class="ds">رغوة سميكة</div></div><div class="pr">55<i>ج.م</i></div></div>
+        <div class="item"><div class="t"><div class="nm">ماتشا لاتيه</div><div class="ds">ماتشا ياباني درجة أولى</div></div><div class="pr">75<i>ج.م</i></div></div>
+      </div>
+    </div>
+    <p class="note">الشوفان زيادة 10 ج.م. القهوة بتتقدم في كوب ورقي لو طلبت تيك أواي.</p>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="shead"><h2>الحلويات</h2><span class="hint">من المطبخ</span></div>
+    <div class="items">
+      <div class="item"><div class="t"><div class="nm">كرواسون بالزبدة</div><div class="ds">بيتخبز كل يوم 7 الصبح</div></div><div class="pr">45<i>ج.م</i></div></div>
+      <div class="item"><div class="t"><div class="nm">بان كيك</div><div class="ds">عسل ولبن رايب</div></div><div class="pr">85<i>ج.م</i></div></div>
+      <div class="item"><div class="t"><div class="nm">تشيز كيك</div><div class="ds">قطعة</div></div><div class="pr">80<i>ج.م</i></div></div>
+      <div class="item"><div class="t"><div class="nm">كوكيز شوكولاتة</div><div class="ds">طالعة من الفرن</div></div><div class="pr">35<i>ج.م</i></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="shead"><h2>المواعيد</h2><span class="hint">كل يوم</span></div>
+    <div class="days" id="days">
+      <div class="day" data-day="6"><b>السبت</b><span>8 الصبح لـ 11 بالليل</span></div>
+      <div class="day" data-day="0"><b>الحد</b><span>8 الصبح لـ 11 بالليل</span></div>
+      <div class="day" data-day="1"><b>الاتنين</b><span>8 الصبح لـ 11 بالليل</span></div>
+      <div class="day" data-day="2"><b>التلات</b><span>8 الصبح لـ 11 بالليل</span></div>
+      <div class="day" data-day="3"><b>الأربع</b><span>8 الصبح لـ 11 بالليل</span></div>
+      <div class="day" data-day="4"><b>الخميس</b><span>8 الصبح لـ 12 بالليل</span></div>
+      <div class="day" data-day="5"><b>الجمعة</b><span>9 الصبح لـ 12 بالليل</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="shead"><h2>المكان</h2><span class="hint">الزمالك</span></div>
+    <div class="place">
+      <p class="lbl">العنوان</p>
+      <p class="addr">14 شارع البرازيل، الزمالك، القاهرة</p>
+      <p>الدور الأرضي، على نفس ناصية جاليري بيكاسو. أقرب حاجة: كوبري 15 مايو، وموقف الزمالك على بعد 4 دقايق مشي.</p>
+      <div class="btns">
+        <a class="b solid" href="https://www.google.com/maps/search/?api=1&amp;query=14%20Brazil%20Street%2C%20Zamalek%2C%20Cairo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          الخريطة
+        </a>
+        <a class="b" href="tel:+201002223333">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></svg>
+          <span dir="ltr">0100 222 3333</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal story">
+  <div class="wrap">
+    <div class="shead"><h2>الحكاية</h2></div>
+    <p>بدأنا في 2019 بعربية قهوة على رصيف البرازيل، وبعدها بقى عندنا مكان صغير بيفتح الصبح بدري وبيفضل مفتوح لحد آخر الليل.</p>
+    <p>البن بنجيبه من محمصة صغيرة في القاهرة، وبنحمصه كل أسبوع على دفعات قليلة عشان الطعم ميبقاش قديم. لو عايز تعرف أصل التحميصة الحالية، اسأل الباريستا وهو هيفتح لك الكيس.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <b>بندق</b>
+    <p>14 شارع البرازيل، الزمالك · <span dir="ltr">0100 222 3333</span></p>
+    <p>مفتوح من 8 الصبح، والخميس والجمعة لـ 12 بالليل.</p>
+  </div>
+</footer>
+
+<div class="dock">
+  <a class="wa" href="https://wa.me/201002223333?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B7%D9%84%D8%A8+%D9%85%D9%86+%D8%A8%D9%86%D8%AF%D9%82%3A">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.2 14.8l-.4-.2-2.8.7.7-2.7-.2-.4A8 8 0 0 1 12 4Z"/></svg>
+    اطلب
+  </a>
+  <a class="cl" href="tel:+201002223333">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></svg>
+    كلمنا
+  </a>
+</div>
+
+<script>
+(function(){
+  var H = {
+    0:[8*60,23*60],1:[8*60,23*60],2:[8*60,23*60],3:[8*60,23*60],
+    4:[8*60,24*60],5:[9*60,24*60],6:[8*60,23*60]
+  };
+  function lab(m){
+    if(m===8*60) return '8 الصبح'; if(m===9*60) return '9 الصبح';
+    if(m===23*60) return '11 بالليل'; if(m===24*60) return '12 بالليل';
+    return Math.floor(m/60)+':00';
+  }
+  var now=new Date(), d=now.getDay(), mins=now.getHours()*60+now.getMinutes();
+  var t=H[d], y=H[(d+6)%7], open=false, close=0, openAt=0;
+  if(t && mins>=t[0] && mins<t[1]){open=true;close=t[1];}
+  if(!open && y && mins < (y[1]-1440)){open=true;close=y[1]-1440;}
+  if(!open){ if(t && mins<t[0]) openAt=t[0]; else { var n=H[(d+1)%7]; openAt=n?n[0]:8*60; } }
+  var st=document.getElementById('status'), stx=document.getElementById('statusText');
+  if(open){ stx.textContent='مفتوح لحد '+lab(close); }
+  else { st.classList.add('closed'); stx.textContent='مقفول · بيفتح '+lab(openAt); }
+  var days=document.querySelectorAll('.day');
+  for(var i=0;i<days.length;i++){ if(parseInt(days[i].getAttribute('data-day'),10)===d) days[i].classList.add('now'); }
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){ for(var j=0;j<els.length;j++) els[j].classList.add('in'); return; }
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); },{rootMargin:'0px 0px -6% 0px'});
+  for(var k=0;k<els.length;k++) io.observe(els[k]);
+})();
+</script>
+</body>
+</html>

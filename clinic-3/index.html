@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<script>document.documentElement.className+=" js";</script>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عيادة د. سلمى حلمي — أطفال في المعادي</title>
+<meta name="description" content="عيادة أطفال في المعادي. متابعة نمو وتغذية وتطعيمات، ومواعيد من غير زحمة. احجزي على واتساب.">
+<meta name="theme-color" content="#fffaf4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='10' fill='%23ef7d5a'/%3E%3Ccircle cx='16' cy='14' r='5' fill='%23fffaf4'/%3E%3Cpath d='M8 27c1.6-5 4.4-7 8-7s6.4 2 8 7z' fill='%23fffaf4'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --cream:#fffaf4; --white:#fff; --ink:#2f2a26; --ink-2:#5b524b;
+    --coral:#ef7d5a; --teal:#2a9d8f; --sun:#ffd166;
+    --muted:#8b8177; --line:#f0e6da; --pad:20px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--cream);color:var(--ink);
+    font-family:system-ui,"Segoe UI",Tahoma,sans-serif;font-size:16px;line-height:1.65;
+    -webkit-font-smoothing:antialiased;padding-bottom:92px;
+  }
+  h1,h2,h3,p,ul{margin:0}
+  ul{padding:0;list-style:none}
+  a{color:inherit;text-decoration:none}
+  svg{display:block;max-width:100%}
+  .wrap{max-width:580px;margin:0 auto;padding:0 var(--pad)}
+
+  .hero{position:relative;overflow:hidden;padding:20px 0 26px;background:var(--cream)}
+  .blob{position:absolute;border-radius:50%;filter:blur(2px);opacity:.5}
+  .b1{width:170px;height:170px;background:#ffe3d8;top:-60px;left:-50px}
+  .b2{width:120px;height:120px;background:#d8f0ea;top:60px;right:-50px}
+  .top{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:16.5px}
+  .brand .m{width:32px;height:32px;border-radius:11px;background:var(--coral);display:grid;place-items:center;color:#fff}
+  .brand small{display:block;color:var(--muted);font-size:11px;font-weight:600;line-height:1.2}
+  .open{position:relative;font-size:12px;font-weight:800;border-radius:999px;padding:7px 12px;background:#e6f6f1;color:#1c7a6d;white-space:nowrap}
+  .open.off{background:#fdece6;color:#b04c2e}
+  h1{position:relative;font-size:36px;line-height:1.14;letter-spacing:-.02em;font-weight:800;margin-top:24px;max-width:20ch}
+  .hl{background:linear-gradient(transparent 62%, #ffe0a3 62%)}
+  .lede{position:relative;margin-top:12px;color:var(--ink-2);font-size:16px;max-width:33ch}
+  .cta{position:relative;display:flex;gap:9px;margin-top:18px}
+  .btn{flex:1;min-height:52px;border-radius:16px;display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:800;font-size:15px;white-space:nowrap;padding:0 10px;border:1px solid transparent}
+  .btn svg{width:17px;height:17px;flex:none}
+  .btn.p{background:var(--coral);color:#fff}
+  .btn.s{background:#fff;border-color:var(--line);color:var(--ink)}
+
+  section{padding:28px 0}
+  .sh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px}
+  h2{font-size:23px;font-weight:800;letter-spacing:-.01em}
+  .sh span{font-size:12.5px;color:var(--muted);white-space:nowrap}
+
+  .cards{display:grid;gap:10px}
+  .cd{border-radius:18px;padding:16px;border:1px solid var(--line);background:#fff}
+  .cd .ic{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;margin-bottom:10px}
+  .cd .ic svg{width:19px;height:19px}
+  .cd b{font-size:16px;display:block}
+  .cd p{font-size:13px;color:var(--muted);margin-top:3px}
+  .cd .pr{margin-top:10px;font-weight:800;font-size:14.5px;color:var(--ink)}
+  .cd.c1 .ic{background:#ffe6dc;color:var(--coral)}
+  .cd.c2 .ic{background:#ddf2ee;color:var(--teal)}
+  .cd.c3 .ic{background:#fff2d2;color:#b48312}
+
+  .vac{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+  .vr{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 15px;border-bottom:1px solid var(--line);font-size:14px}
+  .vr:last-child{border-bottom:0}
+  .vr b{font-weight:700}
+  .vr span{color:var(--muted);font-size:13px;white-space:nowrap}
+
+  .doc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+  .doc .row{display:flex;gap:13px;align-items:center}
+  .doc .av{width:52px;height:52px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:900;font-size:18px;flex:none}
+  .doc b{font-size:16px;display:block}
+  .doc .sp{font-size:12.5px;color:var(--muted)}
+  .doc p{font-size:13.5px;color:var(--ink-2);margin-top:12px}
+  .doc .days{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+  .doc .days span{font-size:11.5px;border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--ink-2);background:var(--cream);white-space:nowrap}
+  .doc .days span.now{border-color:var(--teal);color:var(--teal);font-weight:700}
+
+  .hours{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+  .hr{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 15px;border-bottom:1px solid var(--line);font-size:14.5px}
+  .hr:last-child{border-bottom:0}
+  .hr b{font-weight:700}
+  .hr span{color:var(--muted);white-space:nowrap}
+  .hr.now{background:#fdf3e8}
+  .hr.now b::after{content:"النهاردة";font-size:10.5px;font-weight:800;color:#fff;background:var(--coral);padding:1px 7px;border-radius:999px;margin-inline-start:7px}
+
+  .place{background:#fff;border:1px solid var(--line);border-radius:18px;padding:17px}
+  .place .v{font-size:16px;font-weight:800;margin-top:4px}
+  .place p{font-size:13.5px;color:var(--muted);margin-top:8px}
+  .place .acts{display:flex;gap:9px;margin-top:14px}
+  .place .acts a{flex:1;min-height:48px;border-radius:14px;border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center;gap:7px;font-size:14px;font-weight:700;white-space:nowrap}
+  .place .acts a.map{background:var(--teal);border-color:var(--teal);color:#fff}
+  .place .acts svg{width:16px;height:16px}
+
+  footer{border-top:1px solid var(--line);padding:22px 0 8px;color:var(--muted);font-size:12.5px}
+  footer b{color:var(--ink);font-size:15px;display:block;margin-bottom:4px}
+
+  .dock{position:fixed;inset:auto 0 0 0;z-index:20;background:rgba(255,250,244,.96);border-top:1px solid var(--line);backdrop-filter:blur(8px)}
+  .dock .in{display:flex;gap:8px;padding:10px var(--pad);max-width:580px;margin:0 auto}
+  .dock a{flex:1;min-height:48px;border-radius:14px;display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:800;font-size:14.5px}
+  .dock a.wa{background:var(--coral);color:#fff}
+  .dock a.cl{background:#fff;border:1px solid var(--line);color:var(--ink)}
+  .dock svg{width:17px;height:17px}
+
+  .reveal{transition:opacity .45s ease,transform .45s ease}
+  html.js .reveal{opacity:0;transform:translateY(8px)}
+  html.js .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){html.js .reveal{opacity:1;transform:none;transition:none}}
+  @media (min-width:560px){ h1{font-size:42px} .cards{grid-template-columns:1fr 1fr} }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <span class="blob b1"></span><span class="blob b2"></span>
+  <div class="wrap">
+    <div class="top">
+      <span class="brand"><span class="m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="width:16px;height:16px"><circle cx="12" cy="9" r="3.6"/><path d="M5 20c1.4-4 3.8-6 7-6s5.6 2 7 6"/></svg></span><span>د. سلمى حلمي<small>عيادة أطفال · المعادي</small></span></span>
+      <span class="open" id="openBadge">مفتوح دلوقتي</span>
+    </div>
+    <h1>عيادة أطفال <span class="hl">بتبطّن</span> وبتسمع الأول.</h1>
+    <p class="lede">موعد كل طفل 25 دقيقة، والكشف بيبدأ بسماع الأم قبل ما نلمس الطفل. متابعة نمو وتغذية وتطعيمات.</p>
+    <div class="cta">
+      <a class="btn p" href="https://wa.me/201008889999?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%AD%D8%AC%D8%B2+%D9%85%D9%88%D8%B9%D8%AF+%D9%81%D9%8A+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9+%D8%AF.+%D8%B3%D9%84%D9%85%D9%89+%D8%AD%D9%84%D9%85%D9%8A.">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.2 14.8l-.4-.2-2.8.7.7-2.7-.2-.4A8 8 0 0 1 12 4Z"/></svg>
+        احجز على واتساب
+      </a>
+      <a class="btn s" href="tel:+201008889999">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></svg>
+        اتصل
+      </a>
+    </div>
+  </div>
+</header>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="sh"><h2>بنعمل إيه</h2><span>من الولادة لـ 12 سنة</span></div>
+    <div class="cards">
+      <div class="cd c1"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 18h16"/><path d="M7 18V9M12 18V6M17 18v-6"/></svg></span><b>متابعة النمو</b><p>وزن وطول ومحيط رأس، ومخطط النمو في الملف.</p><div class="pr">200 ج.م</div></div>
+      <div class="cd c2"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M8 4v6l-3 7a2 2 0 0 0 1.8 3h10.4a2 2 0 0 0 1.8-3l-3-7V4"/><path d="M8 4h8"/></svg></span><b>تغذية ورضاعة</b><p>خطة تغذية عملية للأم، من أول تفطيم لحد المدرسة.</p><div class="pr">250 ج.م</div></div>
+      <div class="cd c3"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 3v6M9 6h6"/><path d="M6 14h12v5a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/></svg></span><b>تطعيمات إجبارية</b><p>التطعيمات الوزارية، والكارت بيتحدث في نفس الزيارة.</p><div class="pr">حسب التطعيم</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="sh"><h2>جدول التطعيمات</h2><span>مختصر</span></div>
+    <div class="vac">
+      <div class="vr"><b>عند الولادة</b><span>درن + كبدي ب</span></div>
+      <div class="vr"><b>شهرين</b><span>خماسي + شلل + رئوي</span></div>
+      <div class="vr"><b>4 شهور</b><span>خماسي + شلل + رئوي</span></div>
+      <div class="vr"><b>6 شهور</b><span>خماسي + شلل</span></div>
+      <div class="vr"><b>9 شهور</b><span>حصبة</span></div>
+      <div class="vr"><b>سنة</b><span>ثلاثي + حصبة</span></div>
+      <div class="vr"><b>سنة ونص</b><span>ثلاثي + شلل + رئوي</span></div>
+    </div>
+    <p style="margin-top:12px;font-size:12.5px;color:var(--muted)">لو طفلك متأخر في تطعيم، بنعمل خطة تعويض في الزيارة. هات الكارت معاك.</p>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="sh"><h2>الدكتورة</h2><span>ملف لكل طفل</span></div>
+    <div class="doc">
+      <div class="row"><span class="av">س</span><div><b>د. سلمى حلمي</b><div class="sp">أخصائية أطفال وحديثي ولادة · زميل كلية أطباء الأطفال</div></div></div>
+      <p>بتشتغل في العيادة لوحدها، وكل طفل ليه ملف مكتوب فيه الوزن والتطعيمات وآخر كام زيارة. لو محتاج استشارة مستعجلة بعد الزيارة، بتقدر تبعت على واتساب.</p>
+      <div class="days">
+        <span data-day="6">السبت 4 لـ 9</span>
+        <span data-day="0">الحد 4 لـ 9</span>
+        <span data-day="1">الاتنين 4 لـ 9</span>
+        <span data-day="3">الأربع 10 لـ 2</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="sh"><h2>المواعيد</h2><span>بالحجز</span></div>
+    <div class="hours" id="hours">
+      <div class="hr" data-day="6"><b>السبت</b><span>4 العصر لـ 9 بالليل</span></div>
+      <div class="hr" data-day="0"><b>الحد</b><span>4 العصر لـ 9 بالليل</span></div>
+      <div class="hr" data-day="1"><b>الاتنين</b><span>4 العصر لـ 9 بالليل</span></div>
+      <div class="hr" data-day="2"><b>التلات</b><span>مقفول</span></div>
+      <div class="hr" data-day="3"><b>الأربع</b><span>10 الصبح لـ 2 العصر</span></div>
+      <div class="hr" data-day="4"><b>الخميس</b><span>مقفول</span></div>
+      <div class="hr" data-day="5"><b>الجمعة</b><span>مقفول</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="sh"><h2>العيادة فين</h2><span>المعادي</span></div>
+    <div class="place">
+      <p style="font-size:12px;letter-spacing:.08em;color:var(--muted)">العنوان</p>
+      <p class="v">8 شارع 9، المعادي، القاهرة</p>
+      <p>الدور الأول، فوق مخبز العيش البلدي، والدور أرضي عشان عربية الأطفال تدخل. أقرب حاجة: محطة مترو المعادي، 4 دقايق مشي. فيه مكان توقف قدام العمارة.</p>
+      <div class="acts">
+        <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=8%20Street%209%2C%20Maadi%2C%20Cairo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          الخريطة
+        </a>
+        <a href="tel:+201008889999">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></svg>
+          <span dir="ltr">0100 888 9999</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <b>عيادة د. سلمى حلمي</b>
+    <p>8 شارع 9، المعادي · <span dir="ltr">0100 888 9999</span></p>
+    <p>السبت والحد والاتنين 4 لـ 9، والأربع 10 لـ 2. التلات والخميس والجمعة مقفول.</p>
+    <p>الحجز بواتساب، وبنبعت تذكير قبل الموعد بيوم.</p>
+  </div>
+</footer>
+
+<div class="dock">
+  <div class="in">
+    <a class="wa" href="https://wa.me/201008889999?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%AD%D8%AC%D8%B2+%D9%85%D9%88%D8%B9%D8%AF+%D9%81%D9%8A+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9+%D8%AF.+%D8%B3%D9%84%D9%85%D9%89+%D8%AD%D9%84%D9%85%D9%8A.">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.2 14.8l-.4-.2-2.8.7.7-2.7-.2-.4A8 8 0 0 1 12 4Z"/></svg>
+      احجز موعد
+    </a>
+    <a class="cl" href="tel:+201008889999">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></svg>
+      اتصل
+    </a>
+  </div>
+</div>
+
+<script>
+(function(){
+  var H={6:[16*60,21*60],0:[16*60,21*60],1:[16*60,21*60],3:[10*60,14*60]};
+  var now=new Date(),d=now.getDay(),mins=now.getHours()*60+now.getMinutes();
+  var t=H[d],open=false;
+  if(t&&mins>=t[0]&&mins<t[1]) open=true;
+  var b=document.getElementById('openBadge');
+  if(!open){ b.textContent='مقفول دلوقتي'; b.classList.add('off'); }
+  var rows=document.querySelectorAll('.hr');
+  for(var i=0;i<rows.length;i++){ if(parseInt(rows[i].getAttribute('data-day'),10)===d) rows[i].classList.add('now'); }
+  var ds=document.querySelectorAll('.doc .days span');
+  for(var j=0;j<ds.length;j++){ if(parseInt(ds[j].getAttribute('data-day'),10)===d) ds[j].classList.add('now'); }
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){ for(var k=0;k<els.length;k++) els[k].classList.add('in'); return; }
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); },{rootMargin:'0px 0px -6% 0px'});
+  for(var m=0;m<els.length;m++) io.observe(els[m]);
+})();
+</script>
+</body>
+</html>

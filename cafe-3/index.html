@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<script>document.documentElement.className+=" js";</script>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قعدة — سطوح قهوة في وسط البلد</title>
+<meta name="description" content="قعدة، مقهى على السطوح في وسط البلد. شيشة وقهوة تركي وسحلب، من العصر لآخر الليل.">
+<meta name="theme-color" content="#0b0f0e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0f0e'/%3E%3Ccircle cx='16' cy='17' r='6' fill='%234fd1a5'/%3E%3Cpath d='M9 27h14' stroke='%234fd1a5' stroke-width='2.4'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --bg:#0b0f0e; --bg-2:#111917; --bg-3:#16211e;
+    --mint:#4fd1a5; --mint-dim:#2b7d63;
+    --text:#eafff4; --muted:#87a49b; --line:rgba(234,255,244,.12);
+    --pad:20px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--text);
+    font-family:system-ui,"Segoe UI",Tahoma,sans-serif;
+    font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;
+    padding-bottom:40px;
+  }
+  h1,h2,h3,p,figure,ul{margin:0}
+  ul{padding:0;list-style:none}
+  a{color:inherit;text-decoration:none}
+  svg{display:block;max-width:100%}
+  .wrap{max-width:560px;margin:0 auto;padding:0 var(--pad)}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(120% 80% at 80% -10%, rgba(79,209,165,.28), transparent 60%),
+      radial-gradient(90% 60% at 10% 110%, rgba(79,209,165,.14), transparent 60%),
+      var(--bg);
+    padding:26px 0 0;
+  }
+  .top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .brand{display:flex;align-items:center;gap:9px;font-weight:800;font-size:17px;letter-spacing:.02em}
+  .brand .sq{width:26px;height:26px;border-radius:8px;background:var(--mint);display:grid;place-items:center;color:#06231b;font-size:15px;font-weight:900}
+  .livedot{display:inline-flex;align-items:center;gap:7px;font-size:12px;color:var(--muted);white-space:nowrap}
+  .livedot i{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 0 4px rgba(79,209,165,.16)}
+  .livedot.off i{background:#e0764f;box-shadow:0 0 0 4px rgba(224,118,79,.16)}
+  h1{
+    font-size:74px;line-height:.9;letter-spacing:-.045em;font-weight:900;margin:34px 0 0;
+    background:linear-gradient(180deg,#ffffff,#9fe9cf);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .sub{font-size:13px;letter-spacing:.24em;color:var(--mint);margin-top:8px;font-weight:700}
+  .line{margin-top:18px;color:#cfe6dd;font-size:16px;max-width:30ch}
+  .tonight{
+    margin-top:22px;background:rgba(234,255,244,.05);border:1px solid var(--line);
+    border-radius:16px;padding:14px 15px;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  }
+  .tonight .t1{font-size:12px;color:var(--muted);letter-spacing:.1em}
+  .tonight .t2{font-size:15.5px;font-weight:700;margin-top:3px}
+  .tonight .t3{font-size:12.5px;color:var(--muted);margin-top:2px}
+  .tonight .go{
+    flex:none;min-height:42px;padding:0 14px;border-radius:11px;background:var(--mint);color:#06231b;
+    font-weight:800;font-size:14px;display:inline-flex;align-items:center;gap:7px;
+  }
+  .tonight .go svg{width:16px;height:16px}
+
+  /* rail of cards */
+  section{padding:34px 0}
+  .head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:14px}
+  h2{font-size:23px;font-weight:800;letter-spacing:-.01em}
+  .head span{font-size:12px;color:var(--muted)}
+  .rail{display:flex;gap:12px;overflow-x:auto;padding:0 var(--pad) 6px;scroll-snap-type:x mandatory}
+  .rail::-webkit-scrollbar{display:none}
+  .card{
+    flex:0 0 70%;scroll-snap-align:start;background:var(--bg-2);border:1px solid var(--line);
+    border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:10px;
+  }
+  .card .ic{width:40px;height:40px;border-radius:12px;background:rgba(79,209,165,.14);display:grid;place-items:center;color:var(--mint)}
+  .card .ic svg{width:21px;height:21px}
+  .card h3{font-size:17px;font-weight:800}
+  .card p{font-size:13px;color:var(--muted)}
+  .card .p{margin-top:auto;font-weight:800;font-size:15px;color:var(--mint)}
+  .card .p small{font-size:10.5px;color:var(--muted);font-weight:600;margin-inline-start:3px}
+
+  /* menu list */
+  .menu{border-top:1px solid var(--line)}
+  .row{display:flex;align-items:baseline;gap:12px;padding:15px 0;border-bottom:1px solid var(--line)}
+  .row .n{flex:1;min-width:0}
+  .row .n b{font-weight:700;font-size:15.5px}
+  .row .n span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+  .row .v{font-weight:900;font-size:17px;white-space:nowrap;color:#ffffff}
+  .row .v i{font-style:normal;font-size:10.5px;color:var(--muted);font-weight:600;margin-inline-start:3px}
+  .glabel{font-size:12px;letter-spacing:.16em;color:var(--mint);font-weight:800;margin:26px 0 6px}
+
+  /* hours chips */
+  .chips{display:flex;flex-wrap:wrap;gap:8px}
+  .chip{
+    border:1px solid var(--line);border-radius:999px;padding:8px 12px;font-size:13px;color:#cfe6dd;
+    display:flex;align-items:center;gap:7px;white-space:nowrap;
+  }
+  .chip b{font-weight:700;color:var(--text)}
+  .chip.now{border-color:var(--mint);background:rgba(79,209,165,.12);color:var(--text)}
+  .chip.now b::after{content:" · النهاردة";font-size:10.5px;color:var(--mint)}
+
+  /* address */
+  .addr{
+    display:grid;gap:12px;background:var(--bg-2);border:1px solid var(--line);border-radius:18px;padding:16px;
+  }
+  .addr .l{font-size:12px;letter-spacing:.1em;color:var(--muted)}
+  .addr .v{font-size:15.5px;font-weight:700;margin-top:3px}
+  .addr p{font-size:13px;color:var(--muted);margin-top:6px}
+  .addr .acts{display:flex;gap:9px;margin-top:4px}
+  .addr .acts a{
+    flex:1;min-height:46px;border-radius:12px;border:1px solid var(--line);display:inline-flex;
+    align-items:center;justify-content:center;gap:7px;font-size:14px;font-weight:700;white-space:nowrap;
+  }
+  .addr .acts a.wa{background:var(--mint);color:#06231b;border-color:var(--mint)}
+  .addr .acts svg{width:16px;height:16px}
+
+  footer{padding:26px 0 40px;color:var(--muted);font-size:12.5px;border-top:1px solid var(--line)}
+  footer b{color:var(--text);font-size:15px;display:block;margin-bottom:5px}
+
+  /* fab */
+  .fab{
+    position:fixed;bottom:18px;left:18px;z-index:30;display:flex;flex-direction:column;gap:10px;
+  }
+  .fab a{
+    width:54px;height:54px;border-radius:50%;display:grid;place-items:center;
+    box-shadow:0 10px 24px rgba(0,0,0,.45);
+  }
+  .fab a.wa{background:#1f8a4c;color:#fff}
+  .fab a.cl{background:var(--bg-3);color:var(--text);border:1px solid var(--line)}
+  .fab svg{width:23px;height:23px}
+
+  .reveal{transition:opacity .5s ease,transform .5s ease}
+  html.js .reveal{opacity:0;transform:translateY(12px)}
+  html.js .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){html.js .reveal{opacity:1;transform:none;transition:none}}
+  @media (min-width:560px){ h1{font-size:92px} .card{flex-basis:46%} }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="top">
+      <span class="brand"><span class="sq">ق</span>قعدة</span>
+      <span class="livedot" id="live"><i></i><span id="liveText">مفتوح دلوقتي</span></span>
+    </div>
+    <h1>قعدة</h1>
+    <p class="sub">سطوح · وسط البلد · من 2021</p>
+    <p class="line">تسع سطوح فوق عبد الخالق ثروت، هوا وقهوة تركي وشيشة، ومفيش موسيقى عالية.</p>
+    <div class="tonight">
+      <div>
+        <div class="t1">الليلة</div>
+        <div class="t2" id="tonightMain">مفتوح لحد 3 بعد نص الليل</div>
+        <div class="t3" id="tonightSub">الترابيزات اللي جنب السور بتتحجز بسرعة</div>
+      </div>
+      <a class="go" href="https://wa.me/201003334444?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%AD%D8%AC%D8%B2+%D8%AA%D8%B1%D8%A7%D8%A8%D9%8A%D8%B2%D8%A9+%D8%B9%D9%84%D9%89+%D8%A7%D9%84%D8%B3%D8%B7%D9%88%D8%AD+%D9%81%D9%8A+%D9%82%D8%B9%D8%AF%D8%A9%3A">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.2 14.8l-.4-.2-2.8.7.7-2.7-.2-.4A8 8 0 0 1 12 4Z"/></svg>
+        احجز
+      </a>
+    </div>
+  </div>
+</div>
+
+<section class="reveal" style="padding-bottom:14px">
+  <div class="wrap">
+    <div class="head"><h2>اللي بنقدمه</h2><span>اسحب</span></div>
+  </div>
+  <div class="rail">
+    <article class="card">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 20h14"/><path d="M8 20V9a4 4 0 0 1 8 0v11"/><path d="M12 3v2"/></svg></div>
+      <h3>شيشة معسل</h3>
+      <p>تفاحتين، عنب، ليمون نعناع. الفحم بيتغير كل نص ساعة.</p>
+      <div class="p">90 <small>ج.م</small></div>
+    </article>
+    <article class="card">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h11v6a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5z"/><path d="M16 9h2a2.5 2.5 0 0 1 0 5h-2"/><path d="M8 5c-.8-1 .8-1.6 0-2.6"/></svg></div>
+      <h3>قهوة تركي</h3>
+      <p>على الرملة، مظبوط أو زيادة. بتيجي في كوباية زجاج سخنة.</p>
+      <div class="p">40 <small>ج.م</small></div>
+    </article>
+    <article class="card">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 4h12l-1.5 16h-9z"/><path d="M6 9h12"/></svg></div>
+      <h3>سحلب</h3>
+      <p>بالمكسرات والقرفة، بيتعمل على النار قدامك.</p>
+      <div class="p">55 <small>ج.م</small></div>
+    </article>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="head"><h2>المنيو</h2><span>أسعار السطوح</span></div>
+    <div class="menu">
+      <div class="row"><div class="n"><b>شيشة معسل</b><span>تفاحتين · عنب · ليمون نعناع · علكة</span></div><div class="v">90<i>ج.م</i></div></div>
+      <div class="row"><div class="n"><b>رأس زيادة</b><span>تبديل معسل في نفس الشيشة</span></div><div class="v">35<i>ج.م</i></div></div>
+      <div class="row"><div class="n"><b>قهوة تركي</b><span>مظبوط أو زيادة</span></div><div class="v">40<i>ج.م</i></div></div>
+      <div class="row"><div class="n"><b>شاي بالنعناع</b><span>براد صغير</span></div><div class="v">25<i>ج.م</i></div></div>
+      <div class="row"><div class="n"><b>سحلب بالمكسرات</b><span>بندق وجوز هند</span></div><div class="v">55<i>ج.م</i></div></div>
+      <div class="row"><div class="n"><b>عصير قصب</b><span>طازج</span></div><div class="v">30<i>ج.م</i></div></div>
+    </div>
+    <p class="glabel">أكل خفيف</p>
+    <div class="menu">
+      <div class="row"><div class="n"><b>بطاطس بالجبنة</b><span>شيدر ومستردة</span></div><div class="v">65<i>ج.م</i></div></div>
+      <div class="row"><div class="n"><b>ناتشوز</b><span>جبنة وصوص طماطم</span></div><div class="v">75<i>ج.م</i></div></div>
+      <div class="row"><div class="n"><b>ساندويتش شاورما</b><span>فراخ أو لحمة</span></div><div class="v">90<i>ج.م</i></div></div>
+      <div class="row"><div class="n"><b>وافل شوكولاتة</b><span>مع آيس كريم</span></div><div class="v">70<i>ج.م</i></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="head"><h2>المواعيد</h2><span>كل يوم</span></div>
+    <div class="chips" id="chips">
+      <span class="chip" data-day="6"><b>السبت</b> 5 العصر لـ 3</span>
+      <span class="chip" data-day="0"><b>الحد</b> 5 العصر لـ 3</span>
+      <span class="chip" data-day="1"><b>الاتنين</b> 5 العصر لـ 3</span>
+      <span class="chip" data-day="2"><b>التلات</b> 5 العصر لـ 3</span>
+      <span class="chip" data-day="3"><b>الأربع</b> 5 العصر لـ 3</span>
+      <span class="chip" data-day="4"><b>الخميس</b> 5 العصر لـ 4</span>
+      <span class="chip" data-day="5"><b>الجمعة</b> 6 المغرب لـ 4</span>
+    </div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="wrap">
+    <div class="head"><h2>فين السطوح</h2></div>
+    <div class="addr">
+      <div>
+        <div class="l">العنوان</div>
+        <div class="v">9 شارع عبد الخالق ثروت، وسط البلد</div>
+        <p>العمارة اللي فوق مكتبة مدبولي، خد الأسانسير للدور التاسع وبعدها سلم واحد. أقرب مترو: جمال عبد الناصر، 5 دقايق مشي.</p>
+      </div>
+      <div class="acts">
+        <a class="wa" href="https://wa.me/201003334444?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%AD%D8%AC%D8%B2+%D8%AA%D8%B1%D8%A7%D8%A8%D9%8A%D8%B2%D8%A9+%D8%B9%D9%84%D9%89+%D8%A7%D9%84%D8%B3%D8%B7%D9%88%D8%AD+%D9%81%D9%8A+%D9%82%D8%B9%D8%AF%D8%A9%3A">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.2 14.8l-.4-.2-2.8.7.7-2.7-.2-.4A8 8 0 0 1 12 4Z"/></svg>
+          واتساب
+        </a>
+        <a href="tel:+201003334444">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></svg>
+          <span dir="ltr">0100 333 4444</span>
+        </a>
+      </div>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=9%20Abdel%20Khalek%20Tharwat%2C%20Downtown%2C%20Cairo" style="display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;border-radius:12px;border:1px solid var(--line);font-size:14px;font-weight:700">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" style="width:16px;height:16px"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+        افتح على خرائط جوجل
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <b>قعدة</b>
+    <p>9 شارع عبد الخالق ثروت، وسط البلد · <span dir="ltr">0100 333 4444</span></p>
+    <p>من 5 العصر لـ 3 بعد نص الليل، والخميس والجمعة لـ 4.</p>
+    <p>السطوح بتقفل لو الدنيا مطرت. الحجز بواتساب أحسن من التليفون.</p>
+  </div>
+</footer>
+
+<div class="fab">
+  <a class="wa" href="https://wa.me/201003334444?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%AD%D8%AC%D8%B2+%D8%AA%D8%B1%D8%A7%D8%A8%D9%8A%D8%B2%D8%A9+%D8%B9%D9%84%D9%89+%D8%A7%D9%84%D8%B3%D8%B7%D9%88%D8%AD+%D9%81%D9%8A+%D9%82%D8%B9%D8%AF%D8%A9%3A" aria-label="احجز على واتساب">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.2 14.8l-.4-.2-2.8.7.7-2.7-.2-.4A8 8 0 0 1 12 4Z"/></svg>
+  </a>
+  <a class="cl" href="tel:+201003334444" aria-label="اتصل">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></svg>
+  </a>
+</div>
+
+<script>
+(function(){
+  var H={0:[17*60,27*60],1:[17*60,27*60],2:[17*60,27*60],3:[17*60,27*60],4:[17*60,28*60],5:[18*60,28*60],6:[17*60,27*60]};
+  function lab(m){
+    if(m===17*60) return '5 العصر'; if(m===18*60) return '6 المغرب';
+    if(m===24*60) return '12 بالليل'; if(m===27*60) return '3 بعد نص الليل'; if(m===28*60) return '4 بعد نص الليل';
+    return Math.floor(m/60)+':00';
+  }
+  var now=new Date(),d=now.getDay(),mins=now.getHours()*60+now.getMinutes();
+  var t=H[d],y=H[(d+6)%7],open=false,close=0,openAt=0;
+  if(t&&mins>=t[0]&&mins<t[1]){open=true;close=t[1];}
+  if(!open&&y&&mins<(y[1]-1440)){open=true;close=y[1]-1440;}
+  if(!open){ if(t&&mins<t[0]) openAt=t[0]; else { var n=H[(d+1)%7]; openAt=n?n[0]:17*60; } }
+  var live=document.getElementById('live'),lt=document.getElementById('liveText');
+  var main=document.getElementById('tonightMain'),sub=document.getElementById('tonightSub');
+  if(open){ lt.textContent='مفتوح دلوقتي'; main.textContent='مفتوح لحد '+lab(close); }
+  else { live.classList.add('off'); lt.textContent='مقفول دلوقتي'; main.textContent='بيفتح '+lab(openAt); sub.textContent='ابعتلنا على واتساب نحجزلك من بدري'; }
+  var chips=document.querySelectorAll('.chip');
+  for(var i=0;i<chips.length;i++){ if(parseInt(chips[i].getAttribute('data-day'),10)===d) chips[i].classList.add('now'); }
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){ for(var j=0;j<els.length;j++) els[j].classList.add('in'); return; }
+  var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); },{rootMargin:'0px 0px -6% 0px'});
+  for(var k=0;k<els.length;k++) io.observe(els[k]);
+})();
+</script>
+</body>
+</html>
