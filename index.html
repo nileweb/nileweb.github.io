@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>نماذج مواقع — مقاهي ومطاعم وعيادات</title>
-<meta name="description" content="تسعة نماذج صفحات لمقاهي ومطاعم وعيادات، كل واحدة بشكل مختلف وجاهزة للموبايل.">
+<meta name="description" content="تسعة نماذج صفحات جاهزة للموبايل: ثلاث مقاهي، ثلاث مطاعم، ثلاث عيادات. كل واحدة بشكل مختلف.">
 <meta name="theme-color" content="#f4f4f1">
 <style>
   :root{
@@ -20,48 +20,64 @@
   }
   h1,h2,p{margin:0}
   a{color:inherit;text-decoration:none}
-  .wrap{max-width:680px;margin:0 auto;padding:0 20px}
-  header{padding:44px 0 20px}
+  .wrap{max-width:700px;margin:0 auto;padding:0 20px}
+
+  header{padding:44px 0 6px}
   .eyebrow{font-size:12px;letter-spacing:.18em;color:var(--muted);font-weight:700}
-  h1{font-size:34px;line-height:1.1;letter-spacing:-.03em;font-weight:800;margin-top:12px}
-  .lede{margin-top:14px;color:var(--muted);font-size:16px;max-width:40ch}
-  .counts{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}
-  .counts span{font-size:12.5px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 11px;white-space:nowrap}
-  .counts i{font-style:normal;font-weight:800}
+  h1{font-size:35px;line-height:1.08;letter-spacing:-.035em;font-weight:800;margin-top:14px;text-wrap:balance}
+  .lede{margin-top:14px;color:var(--muted);font-size:16px;max-width:38ch}
+  .strip{display:flex;gap:8px;margin-top:20px;flex-wrap:wrap}
+  .strip span{font-size:12.5px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;white-space:nowrap}
+  .strip i{font-style:normal;font-weight:800}
 
-  section{padding:26px 0}
-  .gh{display:flex;align-items:center;gap:10px;margin-bottom:12px}
-  h2{font-size:15px;font-weight:800;letter-spacing:.02em;white-space:nowrap}
-  .gh .rule{flex:1;height:1px;background:var(--line)}
-  .gh .n{font-size:12px;color:var(--muted);white-space:nowrap}
+  .doors{display:grid;gap:14px;padding:26px 0 6px}
+  a.door{
+    position:relative;display:flex;flex-direction:column;
+    background:#fff;border:1px solid var(--line);border-radius:18px;
+    padding:22px 20px 15px;overflow:hidden;
+    transition:transform .16s ease, box-shadow .16s ease, border-color .16s ease;
+  }
+  a.door:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(0,0,0,.08);border-color:#d3d3c9}
+  a.door::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--accent)}
+  a.door.cafe{--accent:var(--cafe);--tint:rgba(176,123,62,.10)}
+  a.door.rest{--accent:var(--rest);--tint:rgba(209,70,47,.09)}
+  a.door.clinic{--accent:var(--clinic);--tint:rgba(42,157,143,.10)}
 
-  .grid{display:grid;gap:10px}
-  a.card{
-    display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);
-    border-radius:14px;padding:15px 16px;transition:transform .15s ease, box-shadow .15s ease;
+  .top{display:flex;align-items:center;gap:10px}
+  .ic{
+    flex:none;width:34px;height:34px;border-radius:11px;display:grid;place-items:center;
+    background:var(--tint);color:var(--accent);
   }
-  a.card:hover{transform:translateY(-1px);box-shadow:0 8px 20px rgba(0,0,0,.06)}
-  .num{
-    flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;
-    font-size:12.5px;font-weight:800;color:#fff;
-  }
-  .cafe .num{background:var(--cafe)}
-  .rest .num{background:var(--rest)}
-  .clinic .num{background:var(--clinic)}
-  .body{flex:1;min-width:0}
-  .body b{display:block;font-size:16.5px;font-weight:800}
-  .body span{display:block;font-size:12.5px;color:var(--muted);margin-top:1px}
-  .style{
-    flex:none;font-size:11.5px;font-weight:800;border-radius:999px;padding:4px 10px;
+  .ic svg{width:19px;height:19px;display:block}
+  .k{font-size:11.5px;letter-spacing:.18em;color:var(--muted);font-weight:800}
+  .door h2{font-size:28px;font-weight:800;letter-spacing:-.025em;margin-top:14px;line-height:1.15}
+  .door .sub{font-size:13.5px;color:var(--muted);margin-top:7px}
+  .styles{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+  .styles span{
+    font-size:11.5px;font-weight:800;padding:4px 10px;border-radius:999px;
     background:#f2f2ec;color:#5b5b52;white-space:nowrap;
   }
-  .arrow{flex:none;color:#b6b6ab}
+  .go{
+    display:flex;align-items:center;justify-content:space-between;gap:10px;
+    margin-top:16px;padding-top:13px;border-top:1px solid var(--line);
+    font-size:12.5px;font-weight:800;
+  }
+  .go em{font-style:normal;color:var(--muted);font-weight:700}
+  .go .arw{font-size:17px;color:var(--accent);line-height:1}
 
-  footer{border-top:1px solid var(--line);margin-top:16px;padding:22px 0 40px;color:var(--muted);font-size:12.5px}
-  footer b{color:var(--ink);font-size:14px;display:block;margin-bottom:5px}
-  @media (min-width:560px){
-    h1{font-size:44px}
-    .grid{grid-template-columns:1fr 1fr}
+  footer{border-top:1px solid var(--line);margin-top:26px;padding:22px 0 44px;color:var(--muted);font-size:12.5px}
+  footer b{color:var(--ink);font-size:14px;display:block;margin-bottom:6px}
+
+  @media (min-width:760px){
+    .wrap{max-width:940px;padding:0 28px}
+    header{padding-top:64px}
+    h1{font-size:48px;max-width:22ch}
+    .lede{font-size:17px;max-width:44ch}
+    .doors{grid-template-columns:repeat(3,1fr);gap:16px;padding-top:34px}
+    a.door{padding:24px 22px 16px;min-height:250px}
+    .door h2{font-size:30px}
+    .door .sub{flex:1}
+    footer{padding-bottom:56px}
   }
 </style>
 </head>
@@ -69,94 +85,55 @@
 
 <header>
   <div class="wrap">
-    <p class="eyebrow">نماذج جاهزة</p>
-    <h1>تسعة مواقع، تسعة أشكال</h1>
-    <p class="lede">كل نموذج صفحة واحدة، عربي، وبيتفتح على الموبايل في أقل من ثانية. دوس على أي واحد تشوفه كامل.</p>
-    <div class="counts">
-      <span>مقاهي <i>3</i></span>
-      <span>مطاعم <i>3</i></span>
-      <span>عيادات <i>3</i></span>
+    <p class="eyebrow">استوديو مواقع</p>
+    <h1>موقع في يوم، وشكل بيفرّق</h1>
+    <p class="lede">تسعة نماذج كاملة، كل واحدة بشكل مختلف. اختار القسم اللي يهمك وشوف التلاتة كاملين.</p>
+    <div class="strip">
+      <span><i>9</i> نماذج</span>
+      <span><i>3</i> فئات</span>
+      <span>جاهز للموبايل</span>
     </div>
   </div>
 </header>
 
-<section>
-  <div class="wrap">
-    <div class="gh"><h2>مقاهي</h2><span class="rule"></span><span class="n">3 نماذج</span></div>
-    <div class="grid">
-      <a class="card cafe" href="cafe-1/">
-        <span class="num">1</span>
-        <span class="body"><b>قهوة الفناجين</b><span>مقهى بلدي · وسط البلد</span></span>
-        <span class="style">دافي</span>
-        <span class="arrow">‹</span>
-      </a>
-      <a class="card cafe" href="cafe-2/">
-        <span class="num">2</span>
-        <span class="body"><b>قهوة الحبة</b><span>قهوة مختصة · الزمالك</span></span>
-        <span class="style">مينيمال</span>
-        <span class="arrow">‹</span>
-      </a>
-      <a class="card cafe" href="cafe-3/">
-        <span class="num">3</span>
-        <span class="body"><b>سطوح ٩</b><span>سطوح · وسط البلد</span></span>
-        <span class="style">ليلي</span>
-        <span class="arrow">‹</span>
-      </a>
-    </div>
-  </div>
-</section>
+<main class="wrap">
+  <div class="doors">
 
-<section>
-  <div class="wrap">
-    <div class="gh"><h2>مطاعم</h2><span class="rule"></span><span class="n">3 نماذج</span></div>
-    <div class="grid">
-      <a class="card rest" href="restaurant-1/">
-        <span class="num">4</span>
-        <span class="body"><b>مشويات الفحّام</b><span>مشويات · العباسية</span></span>
-        <span class="style">فحمي</span>
-        <span class="arrow">‹</span>
-      </a>
-      <a class="card rest" href="restaurant-2/">
-        <span class="num">5</span>
-        <span class="body"><b>سمك الملاحة</b><span>سمك · المعادي</span></span>
-        <span class="style">بحري</span>
-        <span class="arrow">‹</span>
-      </a>
-      <a class="card rest" href="restaurant-3/">
-        <span class="num">6</span>
-        <span class="body"><b>كشري الطبلة</b><span>كشري · وسط البلد</span></span>
-        <span class="style">بوستري</span>
-        <span class="arrow">‹</span>
-      </a>
-    </div>
-  </div>
-</section>
+    <a class="door cafe" href="cafes/">
+      <div class="top">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h13v4.5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9.5Z"/><path d="M17 10.5h1.4a2.5 2.5 0 0 1 0 5H17"/><path d="M4.5 21.5h12"/></svg></span>
+        <span class="k">الباب الأول</span>
+      </div>
+      <h2>كافيهات</h2>
+      <p class="sub">قهوة بلدي، قهوة مختصة، وسطوح بالليل.</p>
+      <div class="styles"><span>دافي</span><span>مينيمال</span><span>ليلي</span></div>
+      <div class="go"><em>3 نماذج</em><span class="arw">‹</span></div>
+    </a>
 
-<section>
-  <div class="wrap">
-    <div class="gh"><h2>عيادات</h2><span class="rule"></span><span class="n">3 نماذج</span></div>
-    <div class="grid">
-      <a class="card clinic" href="clinic-1/">
-        <span class="num">7</span>
-        <span class="body"><b>عيادة الميزان</b><span>باطنة وأطفال · المهندسين</span></span>
-        <span class="style">هادي</span>
-        <span class="arrow">‹</span>
-      </a>
-      <a class="card clinic" href="clinic-2/">
-        <span class="num">8</span>
-        <span class="body"><b>عيادة المرجان</b><span>تجميل وتقويم · مدينة نصر</span></span>
-        <span class="style">أنيق</span>
-        <span class="arrow">‹</span>
-      </a>
-      <a class="card clinic" href="clinic-3/">
-        <span class="num">9</span>
-        <span class="body"><b>عيادة السوسنة</b><span>عيادة أطفال · المعادي</span></span>
-        <span class="style">ملون</span>
-        <span class="arrow">‹</span>
-      </a>
-    </div>
+    <a class="door rest" href="restaurants/">
+      <div class="top">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3v7a2 2 0 0 0 2 2h0a2 2 0 0 0 2-2V3"/><path d="M8.5 12v9"/><path d="M17.5 21V3c-1.7 1.6-2.6 3.9-2.6 6.6V14h2.6"/></svg></span>
+        <span class="k">الباب التاني</span>
+      </div>
+      <h2>مطاعم</h2>
+      <p class="sub">مشويات على الفحم، سمك، وكشري بالطريقة القديمة.</p>
+      <div class="styles"><span>فحمي</span><span>بحري</span><span>بوستري</span></div>
+      <div class="go"><em>3 نماذج</em><span class="arw">‹</span></div>
+    </a>
+
+    <a class="door clinic" href="clinics/">
+      <div class="top">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4.5"/><path d="M12 8.4v7.2M8.4 12h7.2"/></svg></span>
+        <span class="k">الباب التالت</span>
+      </div>
+      <h2>عيادات</h2>
+      <p class="sub">باطنة وأطفال، أسنان، وعيادة أطفال.</p>
+      <div class="styles"><span>هادي</span><span>أنيق</span><span>ملون</span></div>
+      <div class="go"><em>3 نماذج</em><span class="arw">‹</span></div>
+    </a>
+
   </div>
-</section>
+</main>
 
 <footer>
   <div class="wrap">
