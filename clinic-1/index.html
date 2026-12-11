@@ -99,8 +99,24 @@
   @media (prefers-reduced-motion:reduce){html.js .reveal{opacity:1;transform:none;transition:none}}
   @media (min-width:560px){ h1{font-size:38px} .services{grid-template-columns:1fr 1fr} }
 </style>
+<style id="demo-style">
+  .demo-strip{position:relative;z-index:60;display:flex;align-items:center;justify-content:center;gap:7px;
+    background:#e7efe9;color:#1e2a24;border-bottom:1px solid #d3e0d7;
+    font-family:system-ui,"Segoe UI",Tahoma,sans-serif;font-size:12px;font-weight:700;line-height:1.45;
+    padding:8px 14px;text-align:center}
+  .demo-strip i{width:6px;height:6px;border-radius:50%;background:#4a6b5a;flex:none}
+  .demo-toast{position:fixed;top:0;left:0;right:0;z-index:9999;transform:translateY(-110%);
+    transition:transform .22s ease;background:#1e2a24;color:#f6f8f6;
+    font-family:system-ui,"Segoe UI",Tahoma,sans-serif;font-size:12.5px;font-weight:700;line-height:1.4;
+    text-align:center;padding:11px 16px;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+  .demo-toast.on{transform:translateY(0)}
+  @media (prefers-reduced-motion:reduce){.demo-toast{transition:none}}
+  @media (min-width:600px){.demo-strip{font-size:12.5px}}
+</style>
 </head>
 <body>
+<div class="demo-strip" role="note"><i></i>ده نموذج تجريبي — الأسماء والأرقام والعناوين مش حقيقية</div>
+
 
 <header class="hero">
   <div class="wrap">
@@ -111,11 +127,11 @@
     <h1>موعد في نفس اليوم، ودكتور بيقرا ملفك قبل ما تدخل.</h1>
     <p class="lede">عيادة صغيرة في المهندسين، الكشف فيها 20 دقيقة مش 5، والملف بيتبني عندنا من أول زيارة.</p>
     <div class="cta">
-      <a class="btn p" href="https://wa.me/201006667777?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%AD%D8%AC%D8%B2+%D9%85%D9%88%D8%B9%D8%AF+%D9%81%D9%8A+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86.">
+      <a class="btn p" href="#" data-demo="1">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.2 14.8l-.4-.2-2.8.7.7-2.7-.2-.4A8 8 0 0 1 12 4Z"/></svg>
         احجز على واتساب
       </a>
-      <a class="btn s" href="tel:+201006667777">
+      <a class="btn s" href="#" data-demo="1">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></svg>
         اتصل بالعيادة
       </a>
@@ -193,13 +209,13 @@
       <p class="v">6 شارع البطل أحمد عبد العزيز، المهندسين</p>
       <p>الدور التالت، فوق صيدلية العزيزي، والعمارة فيها أسانسير. أقرب مترو: البحوث، 8 دقايق مشي. فيه انتظار في الشارع بعد 6 المغرب.</p>
       <div class="acts">
-        <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=6%20El%20Batal%20Ahmed%20Abdel%20Aziz%2C%20Mohandessin%2C%20Giza">
+        <a class="map" href="#" data-demo="1">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
           الخريطة
         </a>
-        <a href="tel:+201006667777">
+        <a href="#" data-demo="1">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></svg>
-          <span dir="ltr">0100 666 7777</span>
+          <span dir="ltr">0100 000 0000</span>
         </a>
       </div>
     </div>
@@ -209,7 +225,7 @@
 <footer>
   <div class="wrap">
     <b>عيادة الميزان</b>
-    <p>6 شارع البطل أحمد عبد العزيز، المهندسين · <span dir="ltr">0100 666 7777</span></p>
+    <p>6 شارع البطل أحمد عبد العزيز، المهندسين · <span dir="ltr">0100 000 0000</span></p>
     <p>من السبت للخميس، 10 الصبح لـ 10 بالليل. الجمعة مقفول.</p>
     <p>الحجز بواتساب، وبنأكد الموعد في نفس اليوم.</p>
   </div>
@@ -217,11 +233,11 @@
 
 <div class="dock">
   <div class="in">
-    <a class="wa" href="https://wa.me/201006667777?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%AD%D8%AC%D8%B2+%D9%85%D9%88%D8%B9%D8%AF+%D9%81%D9%8A+%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9+%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86.">
+    <a class="wa" href="#" data-demo="1">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.2 14.8l-.4-.2-2.8.7.7-2.7-.2-.4A8 8 0 0 1 12 4Z"/></svg>
       احجز موعد
     </a>
-    <a class="cl" href="tel:+201006667777">
+    <a class="cl" href="#" data-demo="1">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a11 11 0 0 0 5 5l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></svg>
       اتصل
     </a>
@@ -245,6 +261,21 @@
   if(!('IntersectionObserver' in window)){ for(var k=0;k<els.length;k++) els[k].classList.add('in'); return; }
   var io=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }); },{rootMargin:'0px 0px -6% 0px'});
   for(var m=0;m<els.length;m++) io.observe(els[m]);
+})();
+</script>
+<div class="demo-toast" id="demoToast" role="status" aria-live="polite">ده نموذج تجريبي — الزرار مش شغال</div>
+<script>
+(function(){
+  var t=document.getElementById('demoToast'),timer;
+  function ping(){ if(!t) return; t.classList.add('on'); clearTimeout(timer);
+    timer=setTimeout(function(){ t.classList.remove('on'); },2300); }
+  function dead(el){ return el && el.closest && el.closest('a[data-demo]'); }
+  document.addEventListener('click',function(e){
+    if(dead(e.target)){ e.preventDefault(); ping(); }
+  },true);
+  document.addEventListener('auxclick',function(e){
+    if(dead(e.target)){ e.preventDefault(); }
+  },true);
 })();
 </script>
 </body>
